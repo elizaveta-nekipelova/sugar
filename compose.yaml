@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: sugar-postgres
+    environment:
+      POSTGRES_DB: sugar
+      POSTGRES_USER: sugar
+      POSTGRES_PASSWORD: sugar
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

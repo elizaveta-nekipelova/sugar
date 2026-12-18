@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-sugar-design
+      author: sugar
+      changes:
+        - sqlFile:
+            path: db/changes/001-create-sugar-design.sql
+            relativeToChangelogFile: false
